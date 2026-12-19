@@ -1,0 +1,9 @@
+import type { Metadata } from 'next'
+import { PageBanner, CTASection } from '@/components/site'
+import { company } from '@/data/company'
+
+export const metadata: Metadata = { title: 'Privacy Policy', description: 'How MVC Controls Ltd handles contact information submitted through this website.', alternates: { canonical: '/privacy' }, openGraph: { title: 'Privacy Policy | MVC Controls Ltd', description: 'How MVC Controls Ltd handles website enquiries.', url: '/privacy' }, twitter: { card: 'summary_large_image', title: 'Privacy Policy | MVC Controls Ltd', description: 'How MVC Controls Ltd handles website enquiries.' } }
+
+export default function PrivacyPage() {
+  return <main id="main"><PageBanner eyebrow="INFORMATION" title="Privacy policy" description="How we handle information shared through this website."/><section className="section-pad"><div className="wrap policy-content"><h2>Information you provide</h2><p>When you use the enquiry form, the information you submit is sent to MVC Controls Ltd through the configured form service so we can respond to your request. The form requests contact and enquiry details only.</p><h2>How information is used</h2><p>We use enquiry information to review and respond to the request. We do not sell personal information through this website. Form submissions are processed by Formspree according to its own privacy terms.</p><h2>Contact</h2><p>For questions about an enquiry or information submitted through this website, contact <a href={`mailto:${company.email}`}>{company.email}</a>.</p><p className="policy-note">This summary describes the website enquiry form and is not legal advice. Please have the policy reviewed against MVC Controls Ltd’s actual data-handling practices before production publication.</p></div></section><CTASection/></main>
+}
