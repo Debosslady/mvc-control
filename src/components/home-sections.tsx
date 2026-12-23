@@ -49,7 +49,7 @@ export function HomeHero() {
             ENGINEERING EXCELLENCE. ASSET RELIABILITY.
           </span>
 
-          <h1>
+          <h1 className="htext">
             Protecting assets.
             <br />
             <span>Strengthening operations.</span>
@@ -57,7 +57,7 @@ export function HomeHero() {
             Delivering reliability.
           </h1>
 
-          <p>
+          <p className="ptext">
             MVC Controls Ltd provides integrated engineering,
             asset integrity, corrosion management and industrial
             support services for critical operations.
@@ -73,8 +73,36 @@ export function HomeHero() {
             </ButtonLink>
           </div>
         </div>
- 
-      </div> 
+
+        {/* <div className="hero-bottom">
+          <span>
+            01 / 10 <i />
+          </span>
+
+          <span>
+            ENGINEERING · INTEGRITY · INDUSTRIAL SUPPORT
+          </span>
+
+          <a
+            href="#intro"
+            aria-label="Scroll to company introduction"
+          >
+            <ArrowRight size={17} />
+          </a>
+        </div> */}
+      </div>
+
+      {/* <div className="hero-stamp">
+        <span>BUILT AROUND</span>
+
+        <b>
+          ASSET
+          <br />
+          PERFORMANCE
+        </b>
+
+        <i />
+      </div> */}
     </section>
   );
 }
@@ -407,8 +435,33 @@ export function VisionMission() {
 // ==========================================
 // 7. INDUSTRIES SECTION
 // ==========================================
+  
 
 export function IndustriesSection() {
+  const listRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const list = listRef.current;
+
+    if (!list) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          list.classList.add('is-visible');
+          observer.unobserve(list);
+        }
+      },
+      {
+        threshold: 0.2,
+      }
+    );
+
+    observer.observe(list);
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <section className="industries-section">
       <div className="wrap industries-grid">
@@ -431,10 +484,13 @@ export function IndustriesSection() {
           </p>
         </div>
 
-        <div className="industry-list">
+        <div className="industry-list" ref={listRef}>
           {industries.map((item, index) => (
-            <div key={item}>
-              <span>0{index + 1}</span>
+            <div className="industry-item" key={item}>
+              <span>
+                0{index + 1}
+              </span>
+              
 
               <b>{item}</b>
 
@@ -447,6 +503,7 @@ export function IndustriesSection() {
     </section>
   );
 }
+
 
 
 // ==========================================

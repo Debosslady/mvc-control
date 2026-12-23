@@ -37,7 +37,7 @@ export const company = {
 
   whatsapp:
     process.env.NEXT_PUBLIC_WHATSAPP_URL ||
-    'https://wa.me/2348036827199?text=Hello%20MVC%20Controls%20Ltd%2C%20I%20would%20like%20to%20make%20an%20enquiry.',
+    'https://wa.link/8kdrz0',
 
   socials: {
     facebook: process.env.NEXT_PUBLIC_FACEBOOK_URL || '',
