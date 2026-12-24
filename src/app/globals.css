@@ -1193,7 +1193,8 @@ img {
 }
 
 .vision-lead {
-  padding: 12px 36px 8px 0;
+  padding: 29px;
+  background: #eff3f4;
 }
 
 .vision-lead h2 {
@@ -1210,13 +1211,14 @@ img {
   position: relative;
   min-height: 245px;
   padding: 29px;
-  background: #eff3f4;
+  background: var(--red);
+  color: white;
   overflow: hidden;
 }
 
 .vision-card > span {
   font-size: 9px;
-  color: #16809b;
+  color: #ffd9d5;
   font-weight: 700;
   letter-spacing: .16em;
 }
@@ -1231,7 +1233,7 @@ img {
 
 .vision-card p {
   max-width: 310px;
-  color: #5d6c7d;
+  color: #ffe9e7;
   font-size: clamp(0.9rem, 0.4vw + 0.78rem, 1rem);
   line-height: 1.75;
   position: relative;
@@ -1246,7 +1248,7 @@ img {
   font-weight: 800;
   font-size: 200px;
   line-height: 1;
-  color: #0c31560c;
+  color: #ffffff17;
 }
 
 .mission-card {
@@ -2420,7 +2422,7 @@ img {
 
     .vision-lead {
         grid-column: 1/-1;
-        padding: 0;
+        padding: 26px;
     }
 
     .vision-lead h2 br {
@@ -2683,15 +2685,30 @@ img {
 
     .vision-lead {
         grid-column: auto;
+        padding: 22px;
+    }
+
+    .vision-lead h2 {
+        margin-top: 14px;
     }
 
     .vision-card {
-        min-height: 190px;
-        padding: 23px;
+        min-height: 0;
+        padding: 26px 22px;
     }
 
     .vision-card h3 {
         margin-top: 25px;
+        font-size: 19px;
+    }
+
+    .vision-card p {
+        max-width: none;
+    }
+
+    .vision-mark {
+        font-size: 150px;
+        bottom: -38px;
     }
 
     .vision-lead h2 {
