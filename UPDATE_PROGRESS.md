@@ -37,6 +37,8 @@ end of any session that changes code.
 ### 3. Verification (2026-12-24)
 
 - [x] `npm run typecheck` — passed, no errors
+- [x] `pnpm install --frozen-lockfile` — PASSED (lockfile regenerated after `@netlify/plugin-nextjs` was added)
+- [x] `npm ci --dry-run` — PASSED (npm-based installs also work)
 - [x] `npm run build` — SUCCESS: compiled in 4.3s, 21 routes generated
       (all 10 service detail pages prerendered, `/services` listing restored)
 

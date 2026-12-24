@@ -23,6 +23,10 @@
 - Update-in-place philosophy: preserve project architecture and existing styles; Tailwind preferred for new styling.
 - Dead/leftover files are removed (e.g., duplicate `header.tsx`, empty `index.html`); avoid duplicate element IDs (e.g., `id="top"` in header/footer).
 - `typecheck` script added to `package.json`; completion gate: TypeScript clean + successful `npm run build`.
+- Site is deployed to Netlify via a `netlify.toml` added to the project.
+- Netlify deploy previously failed at dependency install: `@netlify/plugin-nextjs` was in dependencies but the lockfile was out of date. Fix: regenerate the lockfile to match the dependency list; strict install then passes. When adding/removing dependencies, always regenerate the lockfile.
+- Lockfile state matters for deploy: verify strict installs work for both pnpm and npm, since Netlify may pick either.
+- `packageManager: pnpm@12.3.4` pinned in `package.json`; non-standard keys exist in `pnpm-workspace.yaml` — possible friction points if deploys fail again.
 - Optional env vars: `NEXT_PUBLIC_SITE_URL` and social links fall back to sensible defaults; site URL config should not be hardcoded where env override exists.
 - pnpm workspace config fixed; Turbopack dev-server error in sandbox is a platform limitation, not a project bug — production build is the verification standard.
 - Final reports must be factual: list pages/components updated, fixes, files changed, remaining issues, check/build results — never fabricate test results.
@@ -30,4 +34,4 @@
 ## Open questions & assumptions
 
 - Exact brand/design system not documented in memory; infer from existing styles.
-- Whether `.bolt/prompt` contains global instructions has not been established (none provided so far).
+- `.bolt/prompt` currently provides no global instructions; none established so far.
