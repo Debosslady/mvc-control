@@ -182,7 +182,7 @@ export function ContactForm() {
       {status === 'success' && (
         <p className="form-feedback form-success" role="status">
           <CheckCircle2 size={18} />
-          Thank you. Your enquiry has been submitted succssfully.
+          Thank you. Your enquiry has been submitted successfully.
         </p>
       )}
 

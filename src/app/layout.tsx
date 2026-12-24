@@ -82,7 +82,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" data-scroll-behavior="smooth">
-      <body id="top" className="antialiased">
+      <body className="antialiased">
         <a className="skip-link" href="#main">
           Skip to content
         </a>

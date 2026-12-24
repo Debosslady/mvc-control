@@ -18,7 +18,6 @@ export const metadata: Metadata = {
     alternates: {
         canonical: '/'
     },
-    metadataBase: new URL('https://www.mvccontrols.com'),
 
     openGraph: {
         title: 'MVC Controls Ltd | Engineering & Asset Integrity',

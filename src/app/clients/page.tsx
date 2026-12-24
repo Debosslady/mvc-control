@@ -12,7 +12,7 @@ export const metadata: Metadata = {
         title: 'Clients & Partners | MVC Controls Ltd',
         description: 'Industry relationships identified in our company profile.',
         url: '/clients',
-        images: ['/images/hero/engr1.jpgg']
+        images: ['/images/hero/engr1.jpg']
     },
     twitter: {
         card: 'summary_large_image',

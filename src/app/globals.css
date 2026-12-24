@@ -2394,10 +2394,6 @@ img {
         height: 430px;
     }
 
-    .capability-grid article {
-        padding-inline: 17px;
-    }
-
     .service-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -2549,14 +2545,10 @@ img {
     }
 
     .hero-text p {
-        font-size: 13px;
+        font-size: 15px;
         line-height: 1.7;
         margin: 18px 0 23px;
     }
-
-    /* .hero-text .htext {
-        font-size: 48px; 
-    } */
 
     .hero-actions {
         flex-wrap: wrap;
@@ -2601,7 +2593,7 @@ img {
     }
 
     .intro-copy>p {
-        font-size: 12px;
+        font-size: 0.95rem;
     }
 
     .capability-band {
@@ -2755,7 +2747,7 @@ img {
     }
 
     .home-cta-inner>div:first-child>p {
-        font-size: 12px;
+        font-size: 0.95rem;
     }
 
     .home-cta-actions {
@@ -2782,7 +2774,7 @@ img {
     }
 
     .banner-copy>p {
-        font-size: 12px;
+        font-size: 0.95rem;
     }
 
     .about-intro-grid {
@@ -2842,7 +2834,7 @@ img {
     }
 
     .service-detail-copy>p {
-        font-size: 13px;
+        font-size: 0.95rem;
     }
 
     .detail-grid {
@@ -3179,7 +3171,7 @@ img {
 
 @media (max-width: 520px) {
   .mvc-partners-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
     gap: 12px;
   }
 
