@@ -25,6 +25,11 @@ export const metadata: Metadata = {
   },
   description,
   applicationName: 'MVC Controls Ltd',
+  icons: {
+    icon: '/logo.jpeg',
+    shortcut: '/logo.jpeg',
+    apple: '/logo.jpeg',
+  },
   alternates: { canonical: '/' },
   openGraph: {
     type: 'website',

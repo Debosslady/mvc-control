@@ -79,7 +79,21 @@ end of any session that changes code.
 - [x] `npm run typecheck` — PASSED, no errors
 - [x] `npm run build` — PASSED, all 21 routes generated
 
-### 5. Remaining known issues
+### 5. Our Direction mobile overflow and favicon fix (2026-12-25 session)
+
+- [x] Root cause identified: the `@media (max-width: 820px)` rule hid the heading's
+      `<br>` elements, causing the long Our Direction heading to remain one oversized
+      line and expand the mobile grid.
+- [x] Restored heading line breaks on mobile and added `min-width: 0` to all vision
+      grid children so headings and card text cannot expand their grid columns.
+- [x] Registered the uploaded MVC logo at `/logo.jpeg` as the browser icon, shortcut
+      icon and Apple touch icon in the root metadata.
+- [x] `npm run typecheck` — PASSED, no errors.
+- [x] `npm run build` — PASSED; static `out/` generated.
+- [x] Verified `out/logo.jpeg` exists and the generated homepage references `logo.jpeg`
+      six times in its icon metadata.
+
+### 6. Remaining known issues
 
 None outstanding. Notes for future sessions:
 
