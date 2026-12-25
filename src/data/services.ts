@@ -104,7 +104,7 @@ export const services: Service[] = [
       'Engineering and maintenance services for cathodic protection systems.',
     intro:
       'Cathodic protection services support corrosion control for cross-country pipelines, buried plant piping, storage tanks and pressure vessels, from system design through commissioning and troubleshooting.',
-    image: '/images/hero/engr.jpg',
+    image: '/images/hero/offshore-engineering.png',
     imageAlt: 'Industrial pipeline infrastructure at an offshore facility',
     icon: 'ShieldCheck',
     scope: [
@@ -211,7 +211,7 @@ export const services: Service[] = [
       'Marine, shipping, engineering and logistics support for oil and gas operations.',
     intro:
       'Marine support activities cover oil-field requirements across marine, shipping, engineering and related logistics services for oil and gas and allied industries.',
-    image: '/images/hero/engr.jpg',
+    image: '/images/hero/offshore-engineering.png',
     imageAlt: 'Offshore platform and surrounding marine environment',
     icon: 'Ship',
     scope: [

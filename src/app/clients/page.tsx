@@ -35,7 +35,7 @@ export default function ClientsPage() {
                 <div className="wrap">
                     <SectionTitle
                         title="Organisations named by MVC Controls Ltd."
-                        body="The profile notes that the company has contributed through partnerships. Names are shown for reference; no current endorsement or formal partnership is implied." eyebrow={''}                    />
+                        body="The company has contributed through partnerships with the listed companies" eyebrow={''}                    />
 
                     <div className="mvc-partners-grid">
                         {client.map((client, index) => (

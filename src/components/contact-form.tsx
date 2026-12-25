@@ -205,8 +205,7 @@ export function ContactForm() {
 
       {/* Privacy Note */}
       <p className="form-note">
-        Your details are used to respond to this enquiry.
-        Form protected by Formspree spam filtering.
+        Your details are used to respond to this enquiry. 
       </p>
 
     </form>
