@@ -42,7 +42,23 @@ end of any session that changes code.
 - [x] `npm run build` — SUCCESS: compiled in 4.3s, 21 routes generated
       (all 10 service detail pages prerendered, `/services` listing restored)
 
-### 5. MetaMask & image warning fix (2026-12-25 session)
+### 6. Static export image optimization fix (2026-12-25 session)
+
+- [x] Original error: "Image Optimization using the default loader is not compatible
+      with { output: 'export' }" on the hosted site (home page hero image).
+- [x] Root cause: `next.config.mjs` had `output: 'export'` but no `images` setting, so
+      Next.js kept routing images through its server-side optimizer, which does not
+      exist on a static host.
+- [x] Config inspected: `next.config.mjs` (module format `.mjs`; existing `headers()`
+      security headers preserved; `output: 'export'` preserved).
+- [x] Change: merged `images: { unoptimized: true }` into the existing config —
+      no other property added, removed or altered; no component changes needed.
+- [x] `npm run build` — PASSED; `out/` generated and verified: hero image
+      (`engr1.jpg`), client logos and service images all present in the export;
+      zero references to the server-based image optimizer in the built HTML.
+- [x] Remaining issues: none.
+
+### 4. MetaMask & image warning fix (2026-12-25 session)
 
 - [x] Investigated MetaMask error: NO wallet code exists anywhere in the project
       (zero matches for `ethereum` / `metamask` / `eth_requestAccounts` in `src/`).
@@ -62,6 +78,8 @@ end of any session that changes code.
       parents — no other warnings possible.
 - [x] `npm run typecheck` — PASSED, no errors
 - [x] `npm run build` — PASSED, all 21 routes generated
+
+### 5. Remaining known issues
 
 None outstanding. Notes for future sessions:
 
