@@ -547,8 +547,8 @@ export function ClientsPreview() {
                   <Image
                     src={item.logo}
                     alt={`${item.name} logo`}
-                    width={160}
-                    height={90}
+                    fill
+                    sizes="230px"
                     className="client-logo-image"
                   />
                 </div>

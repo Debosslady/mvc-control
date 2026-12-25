@@ -42,7 +42,26 @@ end of any session that changes code.
 - [x] `npm run build` — SUCCESS: compiled in 4.3s, 21 routes generated
       (all 10 service detail pages prerendered, `/services` listing restored)
 
-### 4. Remaining known issues
+### 5. MetaMask & image warning fix (2026-12-25 session)
+
+- [x] Investigated MetaMask error: NO wallet code exists anywhere in the project
+      (zero matches for `ethereum` / `metamask` / `eth_requestAccounts` in `src/`).
+      The error stack trace originates from `chrome-extension://.../scripts/inpage.js` —
+      the visitor's own MetaMask browser extension, not this site. No code change
+      possible or needed; the site cannot cause or fix a third-party extension error.
+- [x] Image warnings root cause: client logos in the home-page carousel and the
+      clients page were the only images using fixed `width`/`height` props while CSS
+      resized one dimension (`height: 110px` / `95px` wrappers), triggering Next.js
+      "width or height modified, but not the other" warnings.
+- [x] Fixed: both logo spots now use `fill` + positioned parent + `object-fit: contain`
+      (same pattern as the rest of the site). Files: `src/components/home-sections.tsx`,
+      `src/app/clients/page.tsx`, `src/app/globals.css` (`.mvc-partners-logo-wrapper`,
+      `.mvc-partners-logo`, `.client-logo` now positioned; removed obsolete
+      `.client-image` rule and dead `.mvc-partners-logo` sizing).
+- [x] All other `<Image>` usages audited: every one already uses `fill` with sized
+      parents — no other warnings possible.
+- [x] `npm run typecheck` — PASSED, no errors
+- [x] `npm run build` — PASSED, all 21 routes generated
 
 None outstanding. Notes for future sessions:
 

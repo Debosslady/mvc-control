@@ -50,10 +50,9 @@ export default function ClientsPage() {
                         <Image
                         src={client.logo}
                         alt={`${client.name} logo`}
-                        width={260}
-                        height={150}
+                        fill
                         className="mvc-partners-logo"
-                        sizes="(max-width: 520px) 50vw, (max-width: 900px) 40vw, 28vw"
+                        sizes="(max-width: 520px) 100vw, (max-width: 900px) 40vw, 28vw"
                         />
                     </div>
                     </article>

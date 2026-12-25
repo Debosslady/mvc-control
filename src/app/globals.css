@@ -3121,6 +3121,7 @@ img {
 /* Logo wrapper */
 
 .mvc-partners-logo-wrapper {
+  position: relative;
   width: 100%;
   height: 110px;
 
@@ -3132,11 +3133,6 @@ img {
 /* Actual company logos */
 
 .mvc-partners-logo {
-  display: block;
-  width: 100%;
-  height: 100%;
-  max-width: 230px;
-
   object-fit: contain;
 
   transition: transform 0.4s ease;
@@ -3257,11 +3253,16 @@ img {
 }
 
 .client-logo {
+  position: relative;
   width: 100%;
   height: 95px;
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+.client-logo-image {
+  object-fit: contain;
 }
 
 .client-image {
@@ -3321,10 +3322,6 @@ img {
 
   .client-logo {
     height: 80px;
-  }
-
-  .client-image {
-    height: 70px;
   }
 
   .client-card h4 {
